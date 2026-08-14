@@ -1,0 +1,50 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            fbiun67513i3uwyi75h2dv31tci7ityl:
+                codePath: train_pre.py
+                codePathLocal: train_pre.py
+                cpu_count: 24
+                cpu_count_logical: 32
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "463303442432"
+                        used: "230355050496"
+                email: liamtbo@gmail.com
+                executable: /home/liam-bouffard/anaconda3/envs/env3.12/bin/python3
+                gpu: NVIDIA GeForce RTX 4070 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 4608
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4070 Laptop GPU
+                      uuid: GPU-4a766e19-f01b-d0bf-a10b-a84126feccdc
+                host: liam-bouffard-Legion-7-16IRX9
+                memory:
+                    total: "33340043264"
+                os: Linux-6.17.0-23-generic-x86_64-with-glibc2.39
+                program: /home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py
+                python: CPython 3.12.13
+                root: /home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3
+                startedAt: "2026-05-24T20:59:45.778737Z"
+                writerId: fbiun67513i3uwyi75h2dv31tci7ityl
+        m: []
+        python_version: 3.12.13
+        t:
+            "1":
+                - 1
+                - 49
+                - 51
+            "2":
+                - 1
+                - 49
+                - 51
+            "3":
+                - 41
+            "4": 3.12.13
+            "5": 0.26.1
+            "12": 0.26.1
+            "13": linux-x86_64

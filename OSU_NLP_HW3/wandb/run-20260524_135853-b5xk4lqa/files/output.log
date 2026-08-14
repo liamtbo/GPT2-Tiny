@@ -1,0 +1,94 @@
+Total Parameters: 85953472
+Batches per update: 34
+Updates for one epoch: 6975
+Training Steps:   0%|                                                                    | 0/6975 [00:00<?, ?updates/s]Traceback (most recent call last):
+here
+1
+2
+11
+x shape: torch.Size([7, 1023, 704])
+z shape: torch.Size([7, 1023, 1056])
+Q shape: torch.Size([7, 1023, 704])
+K shape: torch.Size([7, 1023, 176])
+V shape: torch.Size([7, 1023, 176])
+expanded_Q: torch.Size([7, 8, 1023, 88])
+expanded_K: torch.Size([7, 2, 1023, 88])
+expanded_V: torch.Size([7, 2, 1023, 88])
+norm_Q shape: torch.Size([7, 8, 1023, 88])
+norm_K shape: torch.Size([7, 2, 1023, 88])
+expanded_V shape: torch.Size([7, 2, 1023, 88])
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 172, in <module>
+    main()
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 167, in main
+    pretrain(model, loader, tokenizer, device)
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 77, in pretrain
+    logits = model(batch[:, :-1])
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 472, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1024, in compile_wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 215, in forward
+    print(f'1')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 217, in torch_dynamo_resume_in_forward_at_215
+    print(f'2')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 219, in torch_dynamo_resume_in_forward_at_217
+    x = blk(x)
+        ^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 178, in forward
+    print(f'11')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 179, in torch_dynamo_resume_in_forward_at_178
+    x = x + self.attn(self.ln1(x)) # with residuals
+            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 90, in forward
+    print(f'x shape: {x.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 96, in torch_dynamo_resume_in_forward_at_90
+    print(f'z shape: {z.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 100, in torch_dynamo_resume_in_forward_at_96
+    print(f'Q shape: {Q.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 101, in torch_dynamo_resume_in_forward_at_100
+    print(f'K shape: {K.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 102, in torch_dynamo_resume_in_forward_at_101
+    print(f'V shape: {V.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 113, in torch_dynamo_resume_in_forward_at_102
+    print(f'expanded_Q: {expanded_Q.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 114, in torch_dynamo_resume_in_forward_at_113
+    print(f'expanded_K: {expanded_K.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 115, in torch_dynamo_resume_in_forward_at_114
+    print(f'expanded_V: {expanded_V.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 127, in torch_dynamo_resume_in_forward_at_115
+    print(f'norm_Q shape: {norm_Q.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 128, in torch_dynamo_resume_in_forward_at_127
+    print(f'norm_K shape: {norm_K.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 129, in torch_dynamo_resume_in_forward_at_128
+    print(f'expanded_V shape: {expanded_V.shape}')
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/models/TransformerLM.py", line 134, in torch_dynamo_resume_in_forward_at_129
+    attn = attn.view(B, T, H * d_head) # (B, T, H * d_head)
+                           ^
+NameError: name 'H' is not defined

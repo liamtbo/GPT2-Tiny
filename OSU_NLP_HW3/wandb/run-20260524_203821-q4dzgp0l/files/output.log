@@ -1,0 +1,12 @@
+Total Parameters: 85953472
+Batches per update: 61
+Updates for one epoch: 6803
+Training Steps:   4%|██▎                                                    | 285/6803 [56:56<21:36:26, 11.93s/updates]Traceback (most recent call last):
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 167, in <module>
+    main()
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 162, in main
+    pretrain(model, loader, tokenizer, device)
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 83, in pretrain
+    loss_tracker += loss.item()
+                    ^^^^^^^^^^^
+KeyboardInterrupt

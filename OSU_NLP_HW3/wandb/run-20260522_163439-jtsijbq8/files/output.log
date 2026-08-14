@@ -1,0 +1,55 @@
+Total Parameters: 85953472
+Batches per update: 34
+Updates for one epoch: 6975
+Training Steps:   0%|                                                                    | 0/6975 [00:00<?, ?updates/s]Traceback (most recent call last):
+here
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 172, in <module>
+    main()
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 167, in main
+    pretrain(model, loader, tokenizer, device)
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 77, in pretrain
+    logits = model(batch[:, :-1])
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 472, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1038, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1053, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1037, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1798, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_inductor/compile_fx.py", line 1274, in codegen_and_compile
+    torch._dynamo.repro.after_aot.save_graph_repro(
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_dynamo/repro/after_aot.py", line 751, in save_graph_repro
+    generate_compiler_repro_string(
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_dynamo/repro/after_aot.py", line 543, in generate_compiler_repro_string
+    model_str += _cuda_system_info_comment()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/site-packages/torch/_dynamo/debug_utils.py", line 267, in _cuda_system_info_comment
+    cuda_version_out = subprocess.check_output(["nvcc", "--version"])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/home/liam-bouffard/anaconda3/envs/env3.12/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+torch._inductor.exc.InductorError: NotADirectoryError: [Errno 20] Not a directory: 'nvcc'
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"

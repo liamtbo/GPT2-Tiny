@@ -1,0 +1,13 @@
+Total Parameters: 85953472
+Batches per update: 61
+Updates for one epoch: 6803
+Training Steps:   0%|                                              | 0/6803 [00:00<?, ?updates/s]W0524 16:12:39.323000 1016336 site-packages/torch/_inductor/utils.py:1731] [0/0] Not enough SMs to use max_autotune_gemm mode
+Training Steps:   0%|                                   | 2/6803 [01:02<52:27:22, 27.77s/updates]Traceback (most recent call last):
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 170, in <module>
+    main()
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 165, in main
+    pretrain(model, loader, tokenizer, device)
+  File "/home/liam-bouffard/Desktop/nlp_deep_learning/hw3/OSU_NLP_HW3/train_pre.py", line 83, in pretrain
+    loss_tracker += loss.item()
+                    ^^^^^^^^^^^
+KeyboardInterrupt
