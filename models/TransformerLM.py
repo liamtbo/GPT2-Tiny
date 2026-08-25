@@ -135,7 +135,6 @@ class CausalSelfAttention(nn.Module):
         attn = attn.view(B, T, self.n_heads * self.head_dim) # (B, T, H * d_head)
         # print(f'attn view shape: {attn.shape}')
 
-        # TODO: reshape and project output
         out = self.out(attn)
 
         return out.contiguous()
